@@ -1,3 +1,5 @@
+The work is a trial on Computational Engineering.
+
 Multiple advanced arsenic removal technologies exist, but rural households still depend on low-cost filters for treatment. 
 Those filters, built to the same specifications, often exhibit very different breakthrough times, affecting reliability. 
 This is partly because the pore-scale adsorption dynamics of the in-situ Iron-Oxide Coated Sand (IOCS) layer, a major arsenic removal zone in low-cost systems like Kanchan filters, are not well-constrained in current designs. 
